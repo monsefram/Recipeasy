@@ -1,5 +1,4 @@
 // services/config.js
-// ⚠️ REMPLACE la valeur par le token "base64(username:password)"
-// donné par le prof (ex: 'demo:ReactNative2024!' encodé en base64).
-// services/config.js
+// Token base64 "monsif:EYmOGzHLQC!y0"
 export const MARTHA_APP_AUTH = "bW9uc2lmOkVZbU9HekhMUUMheTA=";
+export const MARTHA_BASE = "http://martha.jh.shawinigan.info/queries";
